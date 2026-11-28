@@ -396,8 +396,8 @@ Weekly exercises designed to make you apply the concepts yourself rather than si
 | :--- | :--- | :--- |
 | **Lecture 13** | JavaScript Foundations: Variables (`let`/`const`), Data Types & Operators | [Open PDF](./lectures/lecture_13.pdf) |
 | **Session 13 Demo** | Console Lab & Basic Expressions | *Upcoming* |
-| **Lecture 14** | Control Flow: Conditionals (`if/else`, `switch`) & Loops (`for`, `while`) | *Upcoming* |
-| **Session 14 Demo** | Logic Building & Loop Exercises | *Upcoming* |
+| **Lecture 14** | Control Flow: Conditionals (`if/else`, `switch`) & Loops (`for`, `while`) | [Open PDF](./lectures/lecture_14.pdf) |
+| **Session 14 Demo** | Logic Building & Loop Exercises | [JS](./code-demos/lecture14.js) |
 | **Assignment 07** | *Upcoming* | — |
 
 </td>
