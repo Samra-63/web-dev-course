@@ -403,6 +403,23 @@ Weekly exercises designed to make you apply the concepts yourself rather than si
 </tr>
 </table>
 
+<table>
+<tr>
+<th width="100%" align="left">Week 08 (Arrays, Modern Array Methods & Objects)</th>
+</tr>
+<tr valign="top">
+<td>
+
+| Resource | Description | Access |
+| :--- | :--- | :--- |
+| **Lecture 15** | Arrays (`push`, `pop`, `slice`, `splice`), Loops, `forEach`/`map`/`filter` & Nested Objects | [Open PDF](./lectures/lecture_15.pdf) |
+| **Session 15 Demo** | Array Methods & Nested Object Manipulation Lab | [JS](./code-demos/lecture15.js) |
+
+
+</td>
+</tr>
+</table>
+
 
 > New weekly modules, code demos, and assignment PDFs are committed every weekend.
 
